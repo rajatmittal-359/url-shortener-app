@@ -1,4 +1,4 @@
-# Mini URL Shortener
+# Mini URL Shortener — Full Stack Developer Assignment
 
 ## Project Overview
 This is a mini URL shortener app. Users can paste an original URL, create a short link, and then use the short link to redirect to the original URL. Each redirect increments a click counter stored in PostgreSQL.
@@ -138,3 +138,11 @@ Behavior:
 1. Deploy the `client/` folder using Vercel.
 2. Set `VITE_API_BASE_URL` to your deployed backend URL (Render).
 3. Build command: `npm run build`, output handled by Vite/Vercel.
+
+## Live Demo
+
+Frontend:
+https://url-shortener-frontend-ewwo.onrender.com
+
+Backend:
+https://url-shortener-app-9mek.onrender.com 

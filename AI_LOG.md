@@ -55,3 +55,15 @@ Tool: ChatGPT
 Asked: What deployment notes are helpful for Render (backend) and Vercel (frontend) for this kind of app?
 Got: Set correct environment variables (`DATABASE_URL`, `BASE_URL`, `VITE_API_BASE_URL`) and describe build/start commands.
 What I did: Added a short “Deployment (Render + Vercel)” section to `README.md`.
+
+## Entry 10
+Tool: ChatGPT
+Asked: How should I configure environment variables properly for deployed frontend/backend communication on Render?
+Got: Use `BASE_URL` on the backend and `VITE_API_BASE_URL` on the frontend, both pointing to deployed services.
+What I did: Configured Render environment variables and verified deployed frontend/backend integration.
+
+## Entry 11
+Tool: ChatGPT
+Asked: What final cleanup steps improve a take-home assignment before submission?
+Got: Remove template boilerplate, add `.env.example` files, update README with live links, and verify deployment flows.
+What I did: Cleaned unused template files, added example environment configs, updated deployment documentation, and verified deployed production flow.
