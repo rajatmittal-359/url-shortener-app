@@ -1,7 +1,7 @@
 # Mini URL Shortener — Full Stack Developer Assignment
 
 ## Project Overview
-This is a mini URL shortener app. Users can paste an original URL, create a short link, and then use the short link to redirect to the original URL. Each redirect increments a click counter stored in PostgreSQL.
+This is a mini URL shortener app. Users can paste an original URL, create a short link, and then use the short link to redirect to the original URL. Each redirect increments a click counter stored in PostgreSQL database.
 
 ## Tech Stack
 - Frontend: React + Vite + Tailwind CSS
@@ -123,7 +123,7 @@ Behavior:
 - Add basic automated tests for route handlers and frontend fetch logic.
 - Improve CORS configuration to allow only the real frontend origin in production.
 
-## Deployment (Render + Vercel)
+## Deployment (Render)
 
 ### Backend (Render)
 1. Create a Render “Web Service” for Node.
@@ -134,10 +134,11 @@ Behavior:
    - `PORT` (optional)
    - `BASE_URL` (must be your Render backend URL, including protocol)
 
-### Frontend (Vercel)
-1. Deploy the `client/` folder using Vercel.
-2. Set `VITE_API_BASE_URL` to your deployed backend URL (Render).
-3. Build command: `npm run build`, output handled by Vite/Vercel.
+### Frontend (Render Static Site)
+1. Deploy the `client/` folder as a Render Static Site.
+2. Set `VITE_API_BASE_URL` to your deployed backend URL.
+3. Build command: `npm install && npm run build`
+4. Publish directory: `dist`
 
 ## Live Demo
 
